@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Dev Block (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Dev Block (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
